@@ -103,3 +103,7 @@ Completar y verificar:
 Esta versión es un sitio estático. El catálogo se modifica manualmente en `app.js`; no hay panel de administración, base de datos, carrito de compras ni procesamiento de pagos. Los enlaces de consulta por producto se habilitan al configurar el número oficial de WhatsApp.
 
 La tipografía Oxanium e Inter se carga desde Google Fonts; si no hay conexión a internet, se usarán fuentes alternativas del sistema.
+
+Puede ver la página en la siguiente dirección: [https://harrueds.github.io/prieto](https://harrueds.github.io/prieto)
+
+Es solamente una maqueta de muestra, no es la página oficial de la empresa. No se garantiza que los datos sean correctos ni que los productos estén disponibles.
